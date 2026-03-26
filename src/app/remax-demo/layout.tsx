@@ -10,7 +10,7 @@ import { rt } from "@/remax-demo/i18n";
 import "./remax-demo.css";
 
 export const metadata: Metadata = {
-  title: "REMAX Demo",
+  title: "Zevi Capital Demo",
   description: "Plataforma operativa inmobiliaria de Zevi Capital desarrollada en Astro"
 };
 

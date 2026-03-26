@@ -30,7 +30,7 @@ const demoAccounts: RemaxDemoAccount[] = [
   {
     id: "demo-direccion",
     name: "Claire Dubois",
-    email: "direccion.demo@remax-demo.test",
+    email: "direccion.demo@remax-capital-demo.test",
     password: "DemoDireccion26!",
     role: "direccion",
     roleLabel: "Direccion demo",
@@ -39,7 +39,7 @@ const demoAccounts: RemaxDemoAccount[] = [
   {
     id: "demo-asesor",
     name: "Julien Moreau",
-    email: "asesor.demo@remax-demo.test",
+    email: "asesor.demo@remax-capital-demo.test",
     password: "DemoAsesor26!",
     role: "asesor",
     roleLabel: "Asesor demo",

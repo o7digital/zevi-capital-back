@@ -14,13 +14,13 @@ export const REMAX_LANGUAGE_COOKIE = "remax_demo_lang";
 export const REMAX_LANGUAGE_STORAGE_KEY = "remax-demo-language";
 
 const copy: Record<string, { es: string; en: string }> = {
-  "REMAX Demo": { es: "REMAX Demo", en: "REMAX Demo" },
+  "Zevi Capital Demo": { es: "Zevi Capital Demo", en: "Zevi Capital Demo" },
   "Plataforma operativa inmobiliaria de Zevi Capital desarrollada en Astro": {
     es: "Plataforma operativa inmobiliaria de Zevi Capital desarrollada en Astro",
     en: "Modern real estate operations platform for Zevi Capital built with Astro"
   },
   "Plataforma ejecutiva": { es: "Plataforma ejecutiva", en: "Executive Platform" },
-  "Plataforma REMAX": { es: "Plataforma REMAX", en: "REMAX Platform" },
+  "Plataforma Zevi Capital": { es: "Plataforma Zevi Capital", en: "Zevi Capital Platform" },
   "Alta de propiedad": { es: "Alta de propiedad", en: "Property Onboarding" },
   "Bajas y cierres": { es: "Bajas y cierres", en: "Closings & Offboarding" },
   Cancelaciones: { es: "Cancelaciones", en: "Cancellations" },
@@ -664,7 +664,7 @@ Object.assign(copy, {
   "Fecha Contrato": { es: "Fecha Contrato", en: "Contract date" },
   "Inicio Promo": { es: "Inicio Promo", en: "Promotion start" },
   "ID AMPI": { es: "ID AMPI", en: "AMPI ID" },
-  "ID REMAX": { es: "ID REMAX", en: "REMAX ID" },
+  "ID Zevi Capital": { es: "ID Zevi Capital", en: "Zevi Capital ID" },
   "Clave Catastral": { es: "Clave Catastral", en: "Cadastral key" },
   "Status Propiedad": { es: "Status Propiedad", en: "Property status" },
   "Alta / Baja": { es: "Alta / Baja", en: "Onboarding / Offboarding" },
@@ -833,7 +833,7 @@ export function normalizeRemaxLanguage(value?: string | null): RemaxLanguage {
 }
 
 export function rt(language: RemaxLanguage, text: string): string {
-  const normalized = text.replaceAll("RE/MAX", "REMAX");
+  const normalized = text.replaceAll("RE/MAX", "Zevi Capital");
   const entry = copy[normalized];
   return entry ? entry[language] : normalized;
 }

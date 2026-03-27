@@ -17,55 +17,55 @@ const adminBaseAdvisors = [
     comisionRate: 0.075,
     activo: true,
     ciudadBase: "Lomas de Chapultepec, Miguel Hidalgo, CDMX",
-    correo: "claire.dubois@remax-capital-demo.test",
+    correo: "claire.dubois@zevi-capital-demo.test",
     telefono: "55 1000 1001"
   },
   {
     id: "camille-laurent",
     nombre: "Camille Laurent",
     clase: "A" as const,
-    tipoPersonal: "asesor" as const,
+    tipoPersonal: "agente" as const,
     rol: "Captacion residencial premium",
     comisionRate: 0.07,
     activo: true,
     ciudadBase: "Polanco, Miguel Hidalgo, CDMX",
-    correo: "camille.laurent@remax-capital-demo.test",
+    correo: "camille.laurent@zevi-capital-demo.test",
     telefono: "55 1000 2040"
   },
   {
     id: "julien-moreau",
     nombre: "Julien Moreau",
     clase: "A" as const,
-    tipoPersonal: "asesor" as const,
+    tipoPersonal: "agente" as const,
     rol: "Cierres y negociacion",
     comisionRate: 0.07,
     activo: true,
     ciudadBase: "Condesa, Cuauhtemoc, CDMX",
-    correo: "julien.moreau@remax-capital-demo.test",
+    correo: "julien.moreau@zevi-capital-demo.test",
     telefono: "55 1000 1180"
   },
   {
     id: "sophie-bernard",
     nombre: "Sophie Bernard",
     clase: "M" as const,
-    tipoPersonal: "asesor" as const,
+    tipoPersonal: "agente" as const,
     rol: "Seguimiento comercial y visitas",
     comisionRate: 0.045,
     activo: true,
     ciudadBase: "Roma Norte, Cuauhtemoc, CDMX",
-    correo: "sophie.bernard@remax-capital-demo.test",
+    correo: "sophie.bernard@zevi-capital-demo.test",
     telefono: "55 1000 3050"
   },
   {
     id: "emma-chevalier",
     nombre: "Emma Chevalier",
     clase: "M" as const,
-    tipoPersonal: "asesor" as const,
+    tipoPersonal: "agente" as const,
     rol: "Rentas ejecutivas",
     comisionRate: 0.045,
     activo: true,
     ciudadBase: "Del Valle, Benito Juarez, CDMX",
-    correo: "emma.chevalier@remax-capital-demo.test",
+    correo: "emma.chevalier@zevi-capital-demo.test",
     telefono: "55 1000 4222"
   },
   {
@@ -77,7 +77,7 @@ const adminBaseAdvisors = [
     comisionRate: null,
     activo: true,
     ciudadBase: "Napoles, Benito Juarez, CDMX",
-    correo: "leo.fournier@remax-capital-demo.test",
+    correo: "leo.fournier@zevi-capital-demo.test",
     telefono: "55 1000 5100"
   },
   {
@@ -89,7 +89,7 @@ const adminBaseAdvisors = [
     comisionRate: null,
     activo: true,
     ciudadBase: "Santa Maria la Ribera, Cuauhtemoc, CDMX",
-    correo: "adele.martin@remax-capital-demo.test",
+    correo: "adele.martin@zevi-capital-demo.test",
     telefono: "55 1000 6120"
   },
   {
@@ -101,7 +101,7 @@ const adminBaseAdvisors = [
     comisionRate: null,
     activo: true,
     ciudadBase: "San Angel, Alvaro Obregon, CDMX",
-    correo: "nora.petit@remax-capital-demo.test",
+    correo: "nora.petit@zevi-capital-demo.test",
     telefono: "55 1000 7007"
   }
 ];
@@ -121,12 +121,12 @@ export default async function RemaxAdminPage() {
         description={
           language === "en"
             ? "Direction view for demo administration: advisor onboarding, commission simulation, language control and color themes without touching any live data."
-            : "Vista de direccion para administracion demo: alta de asesores, simulacion de comisiones, control de idioma y temas de color sin tocar ningun dato real."
+            : "Vista de direccion para administracion demo: alta de agentes, simulacion de comisiones, control de idioma y temas de color sin tocar ningun dato real."
         }
         actions={
           <div className="remax-header-actions">
             <Link href="/remax-demo/asesores" className="button button-secondary">
-              {language === "en" ? "Open agents view" : "Abrir vista de asesores"}
+              {language === "en" ? "Open agents view" : "Abrir vista de agentes"}
             </Link>
             <Link href="/remax-demo/alta?step=clave" className="button">
               {language === "en" ? "Review property flow" : "Revisar flujo de alta"}

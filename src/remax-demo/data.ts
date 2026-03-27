@@ -61,7 +61,7 @@ export const remaxDemoAdvisors: RemaxAdvisor[] = [
     id: "carlos-herrera",
     nombre: "Carlos Herrera",
     clase: "A",
-    tipoPersonal: "asesor",
+    tipoPersonal: "agente",
     rol: "Lider comercial corporativo",
     comisionRate: 0.07,
     activo: true
@@ -70,7 +70,7 @@ export const remaxDemoAdvisors: RemaxAdvisor[] = [
     id: "alejandra-rios",
     nombre: "Alejandra Rios",
     clase: "A",
-    tipoPersonal: "asesor",
+    tipoPersonal: "agente",
     rol: "Captacion residencial premium",
     comisionRate: 0.07,
     activo: true
@@ -79,7 +79,7 @@ export const remaxDemoAdvisors: RemaxAdvisor[] = [
     id: "julieta-mora",
     nombre: "Julieta Mora",
     clase: "A",
-    tipoPersonal: "asesor",
+    tipoPersonal: "agente",
     rol: "Cierres y negociacion",
     comisionRate: 0.07,
     activo: true
@@ -88,7 +88,7 @@ export const remaxDemoAdvisors: RemaxAdvisor[] = [
     id: "andrea-lozano",
     nombre: "Andrea Lozano",
     clase: "A",
-    tipoPersonal: "asesor",
+    tipoPersonal: "agente",
     rol: "Inventario residencial",
     comisionRate: 0.07,
     activo: true
@@ -97,7 +97,7 @@ export const remaxDemoAdvisors: RemaxAdvisor[] = [
     id: "ricardo-salinas",
     nombre: "Ricardo Salinas",
     clase: "M",
-    tipoPersonal: "asesor",
+    tipoPersonal: "agente",
     rol: "Prospeccion zona sur",
     comisionRate: 0.045,
     activo: true
@@ -106,7 +106,7 @@ export const remaxDemoAdvisors: RemaxAdvisor[] = [
     id: "sofia-cardenas",
     nombre: "Sofia Cardenas",
     clase: "M",
-    tipoPersonal: "asesor",
+    tipoPersonal: "agente",
     rol: "Seguimiento comercial",
     comisionRate: 0.045,
     activo: true
@@ -115,25 +115,25 @@ export const remaxDemoAdvisors: RemaxAdvisor[] = [
     id: "luis-navarro",
     nombre: "Luis Navarro",
     clase: "M",
-    tipoPersonal: "asesor",
+    tipoPersonal: "agente",
     rol: "Cobertura y visitas",
     comisionRate: 0.045,
     activo: true
   },
   {
     id: "valeria-mendoza",
-    nombre: "Asesor Demo Norte",
+    nombre: "Agente Demo Norte",
     clase: "M",
-    tipoPersonal: "asesor",
+    tipoPersonal: "agente",
     rol: "Control de cartera",
     comisionRate: 0.0425,
     activo: true
   },
   {
     id: "diego-romero",
-    nombre: "Asesor Demo Poniente",
+    nombre: "Agente Demo Poniente",
     clase: "M",
-    tipoPersonal: "asesor",
+    tipoPersonal: "agente",
     rol: "Rentas residenciales",
     comisionRate: 0.045,
     activo: true
@@ -142,7 +142,7 @@ export const remaxDemoAdvisors: RemaxAdvisor[] = [
     id: "karla-ortega",
     nombre: "Agenda Demo",
     clase: "M",
-    tipoPersonal: "asesor",
+    tipoPersonal: "agente",
     rol: "Agenda y recorridos",
     comisionRate: 0.04,
     activo: true
@@ -151,7 +151,7 @@ export const remaxDemoAdvisors: RemaxAdvisor[] = [
     id: "tomas-aguilar",
     nombre: "Inventario Demo",
     clase: "M",
-    tipoPersonal: "asesor",
+    tipoPersonal: "agente",
     rol: "Inventario y llaves",
     comisionRate: 0.04,
     activo: true
@@ -242,7 +242,7 @@ export const remaxDemoCommunications: RemaxCommunication[] = [
     propiedadClave: "REM-1012",
     fecha: "2026-03-21",
     asunto: "COMUNICADO INTERNO: ALTA DE PROPIEDAD, REM-1012.",
-    destinatarios: ["inventario@remax-capital-demo.test", "recepcion@remax-capital-demo.test"],
+    destinatarios: ["inventario@zevi-capital-demo.test", "recepcion@zevi-capital-demo.test"],
     estado: "enviado",
     resumen: "Se informa el alta demo de REM-1012 y la apertura del expediente operativo.",
     remitente: "Inventario Zevi Capital Demo",
@@ -254,7 +254,7 @@ export const remaxDemoCommunications: RemaxCommunication[] = [
     propiedadClave: "REM-2044",
     fecha: "2026-03-18",
     asunto: "COMUNICADO INTERNO: BAJA / CIERRE DE PROPIEDAD, REM-2044.",
-    destinatarios: ["comisiones@remax-capital-demo.test", "operaciones@remax-capital-demo.test"],
+    destinatarios: ["comisiones@zevi-capital-demo.test", "operaciones@zevi-capital-demo.test"],
     estado: "enviado",
     resumen: "REM-2044 pasa a cerrada y se activa el circuito interno de comisiones demo.",
     remitente: "Inventario Zevi Capital Demo",
@@ -266,7 +266,7 @@ export const remaxDemoCommunications: RemaxCommunication[] = [
     propiedadClave: "REM-3308",
     fecha: "2026-03-24",
     asunto: "COMUNICADO INTERNO: CANCELACION DE PROPIEDAD, REM-3308.",
-    destinatarios: ["direccion.demo@remax-capital-demo.test", "inventario@remax-capital-demo.test"],
+    destinatarios: ["direccion.demo@zevi-capital-demo.test", "inventario@zevi-capital-demo.test"],
     estado: "borrador",
     resumen: "Se documenta la cancelacion demo de REM-3308 con motivo registrado por operaciones.",
     remitente: "Inventario Zevi Capital Demo",
@@ -278,7 +278,7 @@ export const remaxDemoCommunications: RemaxCommunication[] = [
     propiedadClave: "REM-4417",
     fecha: "2026-03-24",
     asunto: "COMUNICADO INTERNO: CANCELACION DE PROPIEDAD, REM-4417.",
-    destinatarios: ["todos@remax-capital-demo.test"],
+    destinatarios: ["todos@zevi-capital-demo.test"],
     estado: "enviado",
     resumen: "Se informa la salida de REM-4417 del inventario demo y el cierre administrativo del expediente.",
     remitente: "Inventario Zevi Capital Demo",
@@ -290,7 +290,7 @@ export const remaxDemoCommunications: RemaxCommunication[] = [
     propiedadClave: "REM-5521",
     fecha: "2026-02-12",
     asunto: "COMUNICADO INTERNO: ALTA DE PROPIEDAD, REM-5521.",
-    destinatarios: ["inventario@remax-capital-demo.test", "recepcion@remax-capital-demo.test"],
+    destinatarios: ["inventario@zevi-capital-demo.test", "recepcion@zevi-capital-demo.test"],
     estado: "enviado",
     resumen: "Nueva captacion residencial demo lista para publicacion y agenda de visitas.",
     remitente: "Inventario Zevi Capital Demo",
@@ -302,7 +302,7 @@ export const remaxDemoCommunications: RemaxCommunication[] = [
     propiedadClave: "REM-6684",
     fecha: "2026-02-28",
     asunto: "COMUNICADO INTERNO: BAJA DE PROPIEDAD, REM-6684.",
-    destinatarios: ["comisiones@remax-capital-demo.test", "operaciones@remax-capital-demo.test"],
+    destinatarios: ["comisiones@zevi-capital-demo.test", "operaciones@zevi-capital-demo.test"],
     estado: "archivado",
     resumen: "La oficina demo REM-6684 se marca como cerrada por firma del contrato ejecutivo.",
     remitente: "Inventario Zevi Capital Demo",
@@ -570,21 +570,21 @@ export const remaxDemoProperties: RemaxProperty[] = [
       noInt: "Nave 4",
       edificio: "",
       piso: "PB",
-      entreCalles: "Av. Logistica y Blvd. Altaria",
-      colonia: "Vista Encino",
+      entreCalles: "Av. Vasco de Quiroga y Blvd. Santa Fe",
+      colonia: "Santa Fe",
       coto: "Parque industrial",
-      fraccionamiento: "Bosque Verde",
-      municipio: "Zapopan",
-      cp: "45130",
-      entidad: "Jalisco",
-      coordenadasGuiaRoji: "BV-12"
+      fraccionamiento: "Bosque de Santa Fe",
+      municipio: "Cuajimalpa de Morelos",
+      cp: "05348",
+      entidad: "CDMX",
+      coordenadasGuiaRoji: "SF-12"
     },
     agenda: {
       condicionesVisitas: "Citas",
       cajaNo: "",
       disponibilidadVisitas: "Disponible",
       estatusLlaves: "Control digital",
-      telCitas: "33 0000 1012",
+      telCitas: "55 0000 1012",
       contactoCitas: "Agenda Demo",
       origen: "Referido",
       origenDetalle: "Red de inversionistas demo"
@@ -691,8 +691,8 @@ export const remaxDemoProperties: RemaxProperty[] = [
       {
         id: "owner-rem-1012-1",
         nombre: "Alejandra Rios",
-        telefono: "33 0000 1112",
-        correo: "owner.demo.a@remax-capital-demo.test",
+        telefono: "55 0000 1112",
+        correo: "owner.demo.a@zevi-capital-demo.test",
         principal: true
       }
     ],
@@ -788,26 +788,26 @@ export const remaxDemoProperties: RemaxProperty[] = [
     altaBaja: "Baja",
     descripcionCorta: "Boulevard Jardines Premier 2044, Local 3",
     address: {
-      calle: "Boulevard Jardines Premier",
+      calle: "Av. Presidente Masaryk",
       noExt: "2044",
       noInt: "Local 3",
       edificio: "",
       piso: "PB",
-      entreCalles: "Av. Central y Paseo Altaria",
-      colonia: "Jardines Premier",
+      entreCalles: "Tennyson y Schiller",
+      colonia: "Polanco V Seccion",
       coto: "",
       fraccionamiento: "",
-      municipio: "Guadalajara",
-      cp: "44680",
-      entidad: "Jalisco",
-      coordenadasGuiaRoji: "JP-20"
+      municipio: "Miguel Hidalgo",
+      cp: "11560",
+      entidad: "CDMX",
+      coordenadasGuiaRoji: "PO-20"
     },
     agenda: {
       condicionesVisitas: "Citas",
       cajaNo: "14",
       disponibilidadVisitas: "Disponible",
       estatusLlaves: "Activas",
-      telCitas: "33 0000 2044",
+      telCitas: "55 0000 2044",
       contactoCitas: "Recepcion Demo",
       origen: "Portal",
       origenDetalle: "Campana demo"
@@ -913,8 +913,8 @@ export const remaxDemoProperties: RemaxProperty[] = [
       {
         id: "owner-rem-2044-1",
         nombre: "Julieta Mora",
-        telefono: "33 0000 2244",
-        correo: "owner.demo.b@remax-capital-demo.test",
+        telefono: "55 0000 2244",
+        correo: "owner.demo.b@zevi-capital-demo.test",
         principal: true
       }
     ],
@@ -1028,18 +1028,18 @@ export const remaxDemoProperties: RemaxProperty[] = [
     altaBaja: "Baja",
     descripcionCorta: "Paseo Puerta del Sol 77, Puerta del Sol",
     address: {
-      calle: "Paseo Puerta del Sol",
+      calle: "Paseo de la Reforma",
       noExt: "77",
       noInt: "",
       edificio: "",
       piso: "",
-      entreCalles: "Av. Sendero y Calle Horizonte",
-      colonia: "Puerta del Sol",
+      entreCalles: "Rio Sena y Rio Lerma",
+      colonia: "Cuauhtemoc",
       coto: "",
       fraccionamiento: "",
-      municipio: "Guadalajara",
-      cp: "44520",
-      entidad: "Jalisco",
+      municipio: "Cuauhtemoc",
+      cp: "06500",
+      entidad: "CDMX",
       coordenadasGuiaRoji: ""
     },
     agenda: {
@@ -1047,7 +1047,7 @@ export const remaxDemoProperties: RemaxProperty[] = [
       cajaNo: "",
       disponibilidadVisitas: "Disponible",
       estatusLlaves: "",
-      telCitas: "33 0000 3308",
+      telCitas: "55 0000 3308",
       contactoCitas: "Alejandra Rios",
       origen: "Personal",
       origenDetalle: ""
@@ -1123,8 +1123,8 @@ export const remaxDemoProperties: RemaxProperty[] = [
       {
         id: "owner-rem-3308-1",
         nombre: "Alejandra Rios",
-        telefono: "33 0000 3301",
-        correo: "owner.demo.a@remax-capital-demo.test",
+        telefono: "55 0000 3301",
+        correo: "owner.demo.a@zevi-capital-demo.test",
         principal: true
       }
     ],
@@ -1194,7 +1194,7 @@ export const remaxDemoProperties: RemaxProperty[] = [
         posicion: "",
         motivoCambio: "Alta inicial",
         motivoMinuta: "Alta",
-        usuario: "Asesor Demo Norte"
+        usuario: "Agente Demo Norte"
       },
       {
         id: "vh-rem-3308-2",
@@ -1335,7 +1335,7 @@ export const remaxDemoProperties: RemaxProperty[] = [
         id: "owner-rem-4417-1",
         nombre: "Andrea Lozano",
         telefono: "81 0000 4411",
-        correo: "owner.demo.c@remax-capital-demo.test",
+        correo: "owner.demo.c@zevi-capital-demo.test",
         principal: true
       }
     ],
@@ -1541,14 +1541,14 @@ export const remaxDemoProperties: RemaxProperty[] = [
         id: "owner-rem-5521-1",
         nombre: "Mariana Fuentes",
         telefono: "81 0000 5522",
-        correo: "owner.demo.d@remax-capital-demo.test",
+        correo: "owner.demo.d@zevi-capital-demo.test",
         principal: true
       },
       {
         id: "owner-rem-5521-2",
         nombre: "Ricardo Salinas",
         telefono: "81 0000 5523",
-        correo: "owner.demo.e@remax-capital-demo.test",
+        correo: "owner.demo.e@zevi-capital-demo.test",
         principal: false
       }
     ],
@@ -1684,7 +1684,7 @@ export const remaxDemoProperties: RemaxProperty[] = [
       ampi: "",
       fichaArchivo: "REM-6684",
       ftPdf: "REM-6684.pdf",
-      comentarios: "Caso demo para mostrar asesor con rol en alta y cierre."
+      comentarios: "Caso demo para mostrar agente con rol en alta y cierre."
     },
     caracteristicas: {
       supTerreno: 180,
@@ -1758,7 +1758,7 @@ export const remaxDemoProperties: RemaxProperty[] = [
         id: "owner-rem-6684-1",
         nombre: "Torre Central 402 Demo",
         telefono: "81 0000 6680",
-        correo: "owner.demo.f@remax-capital-demo.test",
+        correo: "owner.demo.f@zevi-capital-demo.test",
         principal: true
       }
     ],

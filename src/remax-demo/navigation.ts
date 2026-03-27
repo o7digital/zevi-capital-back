@@ -18,7 +18,7 @@ export const remaxDemoNavigation: NavSection[] = [
     items: [
       { label: "Propiedades", href: "/remax-demo/propiedades" },
       { label: "Valores", href: "/remax-demo/valores" },
-      { label: "Asesores", href: "/remax-demo/asesores" },
+      { label: "Agentes", href: "/remax-demo/asesores" },
       { label: "Propietarios", href: "/remax-demo/propietarios" },
       { label: "Comunicados", href: "/remax-demo/comunicados" }
     ]

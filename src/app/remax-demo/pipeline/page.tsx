@@ -156,7 +156,7 @@ export default async function PipelineOperativoPage({
                 )
               },
               { key: "etapa", label: language === "en" ? "Stage" : "Etapa", render: (row) => translatePipelineStage(language, row.stage) },
-              { key: "asesor", label: language === "en" ? "Agent" : "Asesor", render: (row) => getAdvisorById(row.advisorId)?.nombre ?? row.advisorId },
+              { key: "asesor", label: language === "en" ? "Agent" : "Agente", render: (row) => getAdvisorById(row.advisorId)?.nombre ?? row.advisorId },
               { key: "referencia", label: language === "en" ? "Value / reference" : "Valor / referencia", render: (row) => t(row.commercialReference) },
               { key: "estado", label: language === "en" ? "Status" : "Estado", render: (row) => t(row.status) },
               { key: "accion", label: language === "en" ? "Next action" : "Proxima accion", render: (row) => t(row.nextAction) },

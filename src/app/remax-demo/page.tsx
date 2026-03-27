@@ -148,7 +148,7 @@ const dashboardSections: DashboardSection[] = [
       {
         icon: "ALT",
         title: "Altas",
-        description: "Clave, expediente, condiciones, asesores y ficha tecnica en un solo recorrido.",
+        description: "Clave, expediente, condiciones, agentes y ficha tecnica en un solo recorrido.",
         href: altaPropertyHref,
         cta: "Abrir alta",
         note: "Flujo continuo de captura.",
@@ -172,7 +172,7 @@ const dashboardSections: DashboardSection[] = [
         href: cancelPropertyHref,
         cta: "Abrir cancelacion",
         note: "Seguimiento hasta comunicado.",
-        pills: ["Motivo", "Asesores", "Bitacora"],
+        pills: ["Motivo", "Agentes", "Bitacora"],
         tone: "gold"
       },
       {
@@ -236,15 +236,15 @@ const dashboardSections: DashboardSection[] = [
   },
   {
     title: "Equipo y seguimiento",
-    description: "Asesores, guardias, recorridos y comisiones alineados en un mismo entorno operativo.",
+    description: "Agentes, guardias, recorridos y comisiones alineados en un mismo entorno operativo.",
     accent: "gold",
     cards: [
       {
-        icon: "ASE",
-        title: "Asesores",
+        icon: "AGT",
+        title: "Agentes",
         description: "Clase A y M, participacion por contexto y visibilidad del equipo comercial.",
         href: "/remax-demo/asesores",
-        cta: "Ver asesores",
+        cta: "Ver agentes",
         note: "Direccion y equipo en la misma vista.",
         pills: ["Clase A/M", "Participacion", "Equipo"],
         tone: "blue"
@@ -262,7 +262,7 @@ const dashboardSections: DashboardSection[] = [
       {
         icon: "COM",
         title: "Comisiones",
-        description: "Politica, monto y control interno visibles para asesores y administracion.",
+        description: "Politica, monto y control interno visibles para agentes y administracion.",
         href: altaConditionsHref,
         cta: "Ver comisiones",
         note: "Mas claridad para todo el equipo.",
@@ -341,7 +341,7 @@ const benefitCards = [
   {
     icon: "OPS",
     title: "Operacion centralizada",
-    copy: "Propiedades, asesores, propietarios, visitas y cierres trabajan sobre la misma base operativa."
+    copy: "Propiedades, agentes, propietarios, visitas y cierres trabajan sobre la misma base operativa."
   },
   {
     icon: "DIR",
@@ -351,7 +351,7 @@ const benefitCards = [
   {
     icon: "MOV",
     title: "Roadmap movil concreto",
-    copy: "La etapa web resuelve control hoy y la etapa movil acelera al asesor en campo."
+    copy: "La etapa web resuelve control hoy y la etapa movil acelera al agente en campo."
   },
   {
     icon: "INT",
@@ -384,7 +384,7 @@ const openProcesses: OpenProcess[] = [
   {
     type: "Cancelacion",
     property: "REM-3308",
-    stage: "Registro, asesores y condicion de comision",
+    stage: "Registro, agentes y condicion de comision",
     owners: ["Operaciones Demo", "Sofia Cardenas"],
     nextAction: "Validar cancelacion y confirmar salida operativa",
     priority: "media",
@@ -395,7 +395,7 @@ const openProcesses: OpenProcess[] = [
     type: "Seguimiento comercial",
     property: "REM-5521",
     stage: "Visitas, propietarios y control de agenda",
-    owners: ["Recepcion Demo", "Asesor Demo Poniente"],
+    owners: ["Recepcion Demo", "Agente Demo Poniente"],
     nextAction: "Actualizar visitas activas y feedback del cliente",
     priority: "media",
     href: ownersHref,
@@ -428,7 +428,7 @@ const quickActions: QuickAction[] = [
   {
     icon: "APP",
     title: "Ver roadmap movil",
-    description: "Presentar la etapa 2 para asesores en campo.",
+    description: "Presentar la etapa 2 para agentes en campo.",
     href: "/remax-demo#roadmap-producto",
     tag: "Mobile"
   }
@@ -436,7 +436,7 @@ const quickActions: QuickAction[] = [
 
 const mobileScreens: MobileScreen[] = [
   {
-    title: "Dashboard del asesor",
+    title: "Dashboard del agente",
     subtitle: "Buenos dias, Carlos",
     style: "dashboard",
     kpis: [
@@ -467,7 +467,7 @@ const mobileScreens: MobileScreen[] = [
       { label: "Precio", value: "MXN 187,500" },
       { label: "Direccion", value: "Circuito Bosque Verde 128" },
       { label: "Propietario", value: "Alejandra Rios" },
-      { label: "Asesor asignado", value: "Mariana Fuentes" },
+      { label: "Agente asignado", value: "Mariana Fuentes" },
       { label: "Estado", value: "Alta iniciada" }
     ],
     note: "Cliente interesado en agendar visita de seguimiento y revisar acceso para citas.",
@@ -554,7 +554,7 @@ export default async function RemaxMenuOperacionPage() {
     {
       label: "Equipo operativo",
       value: String(totalStaff),
-      note: "Direccion, administracion, recepcion y asesores clase A y M."
+      note: "Direccion, administracion, recepcion y agentes clase A y M."
     }
   ];
 
@@ -587,7 +587,7 @@ export default async function RemaxMenuOperacionPage() {
     {
       label: "Equipo operativo en accion",
       value: String(totalStaff),
-      note: "Direccion, staff, recepcion y asesores activos."
+      note: "Direccion, staff, recepcion y agentes activos."
     }
   ];
 
@@ -698,7 +698,7 @@ export default async function RemaxMenuOperacionPage() {
 
           <div className="remax-hero-benefits">
             <span>{t("Astro, Supabase y Railway")}</span>
-            <span>{t("Gestion centralizada de propiedades, asesores, propietarios, visitas y cierres")}</span>
+            <span>{t("Gestion centralizada de propiedades, agentes, propietarios, visitas y cierres")}</span>
             <span>{t("Plataforma disenada para la operacion inmobiliaria real")}</span>
           </div>
         </div>
@@ -973,7 +973,7 @@ export default async function RemaxMenuOperacionPage() {
                 <p>
                   {language === "en"
                     ? "Hugging Face assisted classification reads agent notes, client comments and commercial signals to prioritize follow-ups, detect sensitive opportunities and improve commercial decision-making."
-                    : "Clasificacion asistida con Hugging Face para leer notas de asesores, comentarios de clientes y senales comerciales con el fin de priorizar seguimientos, detectar oportunidades sensibles y mejorar la toma de decision comercial."}
+                    : "Clasificacion asistida con Hugging Face para leer notas de agentes, comentarios de clientes y senales comerciales con el fin de priorizar seguimientos, detectar oportunidades sensibles y mejorar la toma de decision comercial."}
                 </p>
               </div>
             </div>
@@ -1055,7 +1055,7 @@ export default async function RemaxMenuOperacionPage() {
             <p>
               {language === "en"
                 ? "Designed for leadership, administration, commercial coordination and internal operations. This stage centralizes properties, owners, agents, visits, closings, cancellations, commissions and operational control in a modern, clear and scalable web interface."
-                : "Pensada para direccion, administracion, coordinacion comercial y operacion interna. Esta etapa centraliza la gestion de propiedades, propietarios, asesores, visitas, cierres, cancelaciones, comisiones y control operativo en una interfaz web moderna, clara y escalable."}
+                : "Pensada para direccion, administracion, coordinacion comercial y operacion interna. Esta etapa centraliza la gestion de propiedades, propietarios, agentes, visitas, cierres, cancelaciones, comisiones y control operativo en una interfaz web moderna, clara y escalable."}
             </p>
             <ul className="remax-feature-list">
               <li>{t("Gestion centralizada")}</li>
@@ -1067,14 +1067,14 @@ export default async function RemaxMenuOperacionPage() {
 
           <article className="remax-context-card remax-roadmap-card">
             <span>{language === "en" ? "Stage 2" : "Etapa 2"}</span>
-            <strong>{language === "en" ? "Mobile App for Field Agents" : "App movil para asesores en campo"}</strong>
+            <strong>{language === "en" ? "Mobile App for Field Agents" : "App movil para agentes en campo"}</strong>
             <p>
               {language === "en"
                 ? "Natural evolution of the platform toward a mobile experience for iPhone and Android, connected to the same operating base for lookup, follow-up, visits, communication and rapid field updates."
                 : "Evolucion natural de la plataforma hacia una experiencia movil para iPhone y Android, conectada a la misma base operativa para consulta, seguimiento, visitas, comunicacion y actualizacion rapida de operaciones en campo."}
             </p>
             <ul className="remax-feature-list">
-              <li>{t("Dashboard del asesor")}</li>
+              <li>{t("Dashboard del agente")}</li>
               <li>{t("Agenda de visitas")}</li>
               <li>{t("Ficha de propiedad")}</li>
               <li>{language === "en" ? "Prospect follow-up" : "Seguimiento de prospectos"}</li>
@@ -1098,14 +1098,14 @@ export default async function RemaxMenuOperacionPage() {
 
       <div id="roadmap-producto">
         <AccessSection
-          title={t("Etapa 2 — App movil para asesores en campo")}
+          title={t("Etapa 2 — App movil para agentes en campo")}
           accent="gold"
           action={<span className="remax-section-badge">{language === "en" ? "iPhone and Android via wrapper" : "iPhone y Android via wrapper"}</span>}
         >
           <div className="remax-mobile-stage">
             <div className="remax-mobile-stage-copy">
               <span>{language === "en" ? "Mobile commercial productivity" : "Productividad comercial movil"}</span>
-              <strong>{language === "en" ? "Mobile version focused on commercial productivity for agents outside the office." : "Version movil enfocada en productividad comercial para asesores fuera de oficina."}</strong>
+              <strong>{language === "en" ? "Mobile version focused on commercial productivity for agents outside the office." : "Version movil enfocada en productividad comercial para agentes fuera de oficina."}</strong>
               <p>
                 {language === "en"
                   ? "Designed for iPhone and Android through a wrapper, connected to the same operating base for lookup, follow-up, visits, communication and rapid field updates."
@@ -1223,7 +1223,7 @@ export default async function RemaxMenuOperacionPage() {
           </div>
 
           <p className="remax-mobile-footnote">
-            {t("Pensado para asesores en movimiento: visitas, seguimiento, contacto y operacion rapida desde el telefono.")}
+            {t("Pensado para agentes en movimiento: visitas, seguimiento, contacto y operacion rapida desde el telefono.")}
           </p>
         </AccessSection>
       </div>

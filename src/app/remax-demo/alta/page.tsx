@@ -38,7 +38,7 @@ const altaSteps = [
   { key: "expediente", label: "Expediente" },
   { key: "condiciones", label: "Condiciones" },
   { key: "valores", label: "Valores" },
-  { key: "asesores", label: "Asesores" },
+  { key: "asesores", label: "Agentes" },
   { key: "propietarios", label: "Propietarios" },
   { key: "ficha", label: "Ficha tecnica" }
 ] as const;
@@ -79,7 +79,7 @@ export default async function AltaPage({
         title={language === "en" ? "Property Onboarding" : "Alta de propiedad"}
         description={language === "en"
           ? "Property onboarding workflow in the new platform: first the key is generated, then the operational record is built and finally conditions, values, agents, owners and technical sheet are completed."
-          : "Flujo operativo de alta de la nueva plataforma: primero se genera la clave, luego se construye el expediente operativo y finalmente se completan condiciones, valores, asesores, propietarios y ficha tecnica."}
+          : "Flujo operativo de alta de la nueva plataforma: primero se genera la clave, luego se construye el expediente operativo y finalmente se completan condiciones, valores, agentes, propietarios y ficha tecnica."}
         actions={
           <div className="remax-header-actions">
             <Link href="/remax-demo" className="button button-secondary">
@@ -357,7 +357,7 @@ export default async function AltaPage({
           title={language === "en" ? "Property values" : "Registro de Valores de Propiedades"}
           action={
             <Link href={`/remax-demo/alta?step=asesores&propiedad=${property.clave}`} className="button">
-              {language === "en" ? "Go to onboarding agents" : "Ir a Asesores Alta"}
+              {language === "en" ? "Go to onboarding agents" : "Ir a Agentes Alta"}
             </Link>
           }
         >
@@ -403,10 +403,10 @@ export default async function AltaPage({
               { key: "clave", label: t("Clave Propiedad"), render: () => property.clave },
               {
                 key: "asesor",
-                label: language === "en" ? "Agent" : "Asesor",
+                label: language === "en" ? "Agent" : "Agente",
                 render: (row) => getAdvisorById(row.advisorId)?.nombre ?? row.advisorId
               },
-              { key: "nivel", label: t("Nivel Asesor A/N"), render: (row) => row.nivel },
+              { key: "nivel", label: t("Nivel Agente A/M"), render: (row) => row.nivel },
               { key: "comision", label: t("Com por % / $"), render: (row) => row.comisionTipo },
               {
                 key: "participacion",
@@ -423,7 +423,7 @@ export default async function AltaPage({
             <p>
               {language === "en"
                 ? "In the new platform an agent can exist in more than one context on the same property. "
-                : "En la nueva plataforma un asesor puede existir en mas de un contexto sobre la misma propiedad. "}
+                : "En la nueva plataforma un agente puede existir en mas de un contexto sobre la misma propiedad. "}
               {` `}
               {roleMatrix.length > 0
                 ? roleMatrix

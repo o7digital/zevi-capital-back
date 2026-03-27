@@ -41,12 +41,12 @@ const copy: Record<string, { es: string; en: string }> = {
   Cancelacion: { es: "Cancelacion", en: "Cancellation" },
   Propiedades: { es: "Propiedades", en: "Properties" },
   Valores: { es: "Valores", en: "Values" },
-  Asesores: { es: "Asesores", en: "Agents" },
+  Agentes: { es: "Agentes", en: "Agents" },
   Propietarios: { es: "Propietarios", en: "Owners" },
   Comunicados: { es: "Comunicados", en: "Communications" },
   "Arquitectura web moderna": { es: "Arquitectura web moderna", en: "Modern web architecture" },
   "Gestion centralizada": { es: "Gestion centralizada", en: "Centralized management" },
-  "Propiedades, asesores y cierres": { es: "Propiedades, asesores y cierres", en: "Properties, agents and closings" },
+  "Propiedades, agentes y cierres": { es: "Propiedades, agentes y cierres", en: "Properties, agents and closings" },
   "Operacion comercial, cartera, propietarios, visitas y comunicados en una sola plataforma.": {
     es: "Operacion comercial, cartera, propietarios, visitas y comunicados en una sola plataforma.",
     en: "Commercial operations, portfolio, owners, visits and communications in one platform."
@@ -59,8 +59,8 @@ const copy: Record<string, { es: string; en: string }> = {
     es: "Plataforma disenada para la operacion inmobiliaria real",
     en: "Platform designed for real estate operations"
   },
-  "Gestion centralizada de propiedades, asesores, propietarios, visitas y cierres": {
-    es: "Gestion centralizada de propiedades, asesores, propietarios, visitas y cierres",
+  "Gestion centralizada de propiedades, agentes, propietarios, visitas y cierres": {
+    es: "Gestion centralizada de propiedades, agentes, propietarios, visitas y cierres",
     en: "Centralized management of properties, agents, owners, visits and closings"
   },
   "martes, 24 de marzo de 2026": { es: "martes, 24 de marzo de 2026", en: "Tuesday, March 24, 2026" },
@@ -131,8 +131,8 @@ const copy: Record<string, { es: string; en: string }> = {
     es: "Operacion interna unificada en un solo flujo.",
     en: "Internal operations unified in one workflow."
   },
-  "Direccion, administracion, recepcion y asesores clase A y M.": {
-    es: "Direccion, administracion, recepcion y asesores clase A y M.",
+  "Direccion, administracion, recepcion y agentes clase A y M.": {
+    es: "Direccion, administracion, recepcion y agentes clase A y M.",
     en: "Leadership, administration, front desk and class A and M agents."
   },
   "Mas claridad operativa": { es: "Mas claridad operativa", en: "More operational clarity" },
@@ -153,13 +153,13 @@ Object.assign(copy, {
   "Acciones rapidas": { es: "Acciones rapidas", en: "Quick Actions" },
   "Hoja de ruta del producto": { es: "Hoja de ruta del producto", en: "Product Roadmap" },
   "Etapa 1 — Plataforma Web Operativa": { es: "Etapa 1 — Plataforma Web Operativa", en: "Stage 1 — Web Operations Platform" },
-  "Etapa 2 — App movil para asesores en campo": { es: "Etapa 2 — App movil para asesores en campo", en: "Stage 2 — Mobile App for Field Agents" },
+  "Etapa 2 — App movil para agentes en campo": { es: "Etapa 2 — App movil para agentes en campo", en: "Stage 2 — Mobile App for Field Agents" },
   "Flujos centrales para captar, cerrar, cancelar y mover visitas con una lectura mas clara.": {
     es: "Flujos centrales para captar, cerrar, cancelar y mover visitas con una lectura mas clara.",
     en: "Core workflows to onboard, close, cancel and manage visits with a clearer operational view."
   },
-  "Clave, expediente, condiciones, asesores y ficha tecnica en un solo recorrido.": {
-    es: "Clave, expediente, condiciones, asesores y ficha tecnica en un solo recorrido.",
+  "Clave, expediente, condiciones, agentes y ficha tecnica en un solo recorrido.": {
+    es: "Clave, expediente, condiciones, agentes y ficha tecnica en un solo recorrido.",
     en: "Key generation, record, conditions, agents and technical sheet in one guided flow."
   },
   "Abrir alta": { es: "Abrir alta", en: "Open onboarding" },
@@ -212,15 +212,15 @@ Object.assign(copy, {
   },
   "Abrir control": { es: "Abrir control", en: "Open control" },
   "Operacion de campo sin friccion.": { es: "Operacion de campo sin friccion.", en: "Low-friction field operations." },
-  "Asesores, guardias, recorridos y comisiones alineados en un mismo entorno operativo.": {
-    es: "Asesores, guardias, recorridos y comisiones alineados en un mismo entorno operativo.",
+  "Agentes, guardias, recorridos y comisiones alineados en un mismo entorno operativo.": {
+    es: "Agentes, guardias, recorridos y comisiones alineados en un mismo entorno operativo.",
     en: "Agents, shifts, field routes and commissions aligned in one operational environment."
   },
   "Clase A y M, participacion por contexto y visibilidad del equipo comercial.": {
     es: "Clase A y M, participacion por contexto y visibilidad del equipo comercial.",
     en: "Class A and M, contextual participation and visibility across the commercial team."
   },
-  "Ver asesores": { es: "Ver asesores", en: "View agents" },
+  "Ver agentes": { es: "Ver agentes", en: "View agents" },
   "Direccion y equipo en la misma vista.": { es: "Direccion y equipo en la misma vista.", en: "Leadership and team in one view." },
   "Guardias": { es: "Guardias", en: "Shifts" },
   "Cobertura comercial y continuidad de atencion con foco en recepcion y respuesta.": {
@@ -230,8 +230,8 @@ Object.assign(copy, {
   "Ver guardias": { es: "Ver guardias", en: "View shifts" },
   "Cobertura del dia.": { es: "Cobertura del dia.", en: "Daily coverage." },
   "Comisiones": { es: "Comisiones", en: "Commissions" },
-  "Politica, monto y control interno visibles para asesores y administracion.": {
-    es: "Politica, monto y control interno visibles para asesores y administracion.",
+  "Politica, monto y control interno visibles para agentes y administracion.": {
+    es: "Politica, monto y control interno visibles para agentes y administracion.",
     en: "Policy, amount and internal control visible for agents and administration."
   },
   "Ver comisiones": { es: "Ver comisiones", en: "View commissions" },
@@ -274,8 +274,8 @@ Object.assign(copy, {
   },
   "Ver arquitectura": { es: "Ver arquitectura", en: "View architecture" },
   "Operacion centralizada": { es: "Operacion centralizada", en: "Centralized operations" },
-  "Propiedades, asesores, propietarios, visitas y cierres trabajan sobre la misma base operativa.": {
-    es: "Propiedades, asesores, propietarios, visitas y cierres trabajan sobre la misma base operativa.",
+  "Propiedades, agentes, propietarios, visitas y cierres trabajan sobre la misma base operativa.": {
+    es: "Propiedades, agentes, propietarios, visitas y cierres trabajan sobre la misma base operativa.",
     en: "Properties, agents, owners, visits and closings all run on the same operational base."
   },
   "Lectura ejecutiva": { es: "Lectura ejecutiva", en: "Executive visibility" },
@@ -284,8 +284,8 @@ Object.assign(copy, {
     en: "Leadership and commercial coordination see pipeline, activity and alerts in one unified view."
   },
   "Roadmap movil concreto": { es: "Roadmap movil concreto", en: "Concrete mobile roadmap" },
-  "La etapa web resuelve control hoy y la etapa movil acelera al asesor en campo.": {
-    es: "La etapa web resuelve control hoy y la etapa movil acelera al asesor en campo.",
+  "La etapa web resuelve control hoy y la etapa movil acelera al agente en campo.": {
+    es: "La etapa web resuelve control hoy y la etapa movil acelera al agente en campo.",
     en: "The web stage solves control today and the mobile stage accelerates field agent productivity."
   },
   "Capa inteligente util": { es: "Capa inteligente util", en: "Useful intelligent layer" },
@@ -296,7 +296,7 @@ Object.assign(copy, {
   "Revision de valores y comunicado de salida": { es: "Revision de valores y comunicado de salida", en: "Value review and offboarding communication" },
   "Confirmar ultimo valor y emitir comunicado interno": { es: "Confirmar ultimo valor y emitir comunicado interno", en: "Confirm latest value and issue internal communication" },
   "En revision": { es: "En revision", en: "In review" },
-  "Registro, asesores y condicion de comision": { es: "Registro, asesores y condicion de comision", en: "Record, agents and commission condition" },
+  "Registro, agentes y condicion de comision": { es: "Registro, agentes y condicion de comision", en: "Record, agents and commission condition" },
   "Validar cancelacion y confirmar salida operativa": { es: "Validar cancelacion y confirmar salida operativa", en: "Validate cancellation and confirm operational offboarding" },
   "Listo para comunicado": { es: "Listo para comunicado", en: "Ready for communication" },
   "Visitas, propietarios y control de agenda": { es: "Visitas, propietarios y control de agenda", en: "Visits, owners and schedule control" },
@@ -308,12 +308,12 @@ Object.assign(copy, {
     en: "Open a property record from key generation to technical sheet."
   },
   "Operacion": { es: "Operacion", en: "Operations" },
-  "Presentar la etapa 2 para asesores en campo.": {
-    es: "Presentar la etapa 2 para asesores en campo.",
+  "Presentar la etapa 2 para agentes en campo.": {
+    es: "Presentar la etapa 2 para agentes en campo.",
     en: "Present stage 2 for field agents."
   },
   "Mobile": { es: "Mobile", en: "Mobile" },
-  "Dashboard del asesor": { es: "Dashboard del asesor", en: "Agent Dashboard" },
+  "Dashboard del agente": { es: "Dashboard del agente", en: "Agent Dashboard" },
   "Buenos dias, Carlos": { es: "Buenos dias, Carlos", en: "Good morning, Carlos" },
   "Visitas hoy": { es: "Visitas hoy", en: "Visits today" },
   "Seguimientos pendientes": { es: "Seguimientos pendientes", en: "Pending follow-ups" },
@@ -337,7 +337,7 @@ Object.assign(copy, {
   "Ficha de propiedad": { es: "Ficha de propiedad", en: "Property Profile" },
   Direccion: { es: "Direccion", en: "Address" },
   Propietario: { es: "Propietario", en: "Owner" },
-  "Asesor asignado": { es: "Asesor asignado", en: "Assigned agent" },
+  "Agente asignado": { es: "Agente asignado", en: "Assigned agent" },
   Estado: { es: "Estado", en: "Status" },
   "Alta iniciada": { es: "Alta iniciada", en: "Onboarding started" },
   "Cliente interesado en agendar visita de seguimiento y revisar acceso para citas.": {
@@ -362,8 +362,8 @@ Object.assign(copy, {
   Llamada: { es: "Llamada", en: "Call" },
   Correo: { es: "Correo", en: "Email" },
   "Actualizar estatus": { es: "Actualizar estatus", en: "Update status" },
-  "Pensado para asesores en movimiento: visitas, seguimiento, contacto y operacion rapida desde el telefono.": {
-    es: "Pensado para asesores en movimiento: visitas, seguimiento, contacto y operacion rapida desde el telefono.",
+  "Pensado para agentes en movimiento: visitas, seguimiento, contacto y operacion rapida desde el telefono.": {
+    es: "Pensado para agentes en movimiento: visitas, seguimiento, contacto y operacion rapida desde el telefono.",
     en: "Built for agents on the move: visits, follow-up, contact and fast operations from the phone."
   },
   "Un cockpit de pilotaje inmobiliario con foco en operacion, ritmo comercial, alertas y capacidad de respuesta del equipo.": {
@@ -382,7 +382,7 @@ Object.assign(copy, {
   "Actividad comercial del mes": { es: "Actividad comercial del mes", en: "Commercial activity this month" },
   "Valores y comunicados con movimiento real.": { es: "Valores y comunicados con movimiento real.", en: "Values and communications with real movement." },
   "Equipo operativo en accion": { es: "Equipo operativo en accion", en: "Operating team in action" },
-  "Direccion, staff, recepcion y asesores activos.": { es: "Direccion, staff, recepcion y asesores activos.", en: "Leadership, staff, front desk and active agents." },
+  "Direccion, staff, recepcion y agentes activos.": { es: "Direccion, staff, recepcion y agentes activos.", en: "Leadership, staff, front desk and active agents." },
   Activas: { es: "Activas", en: "Active" },
   Cerradas: { es: "Cerradas", en: "Closed" },
   Canceladas: { es: "Canceladas", en: "Cancelled" },
@@ -414,9 +414,9 @@ Object.assign(copy, {
   "Ver bitacora": { es: "Ver bitacora", en: "View log" },
   "Registro de baja": { es: "Registro de baja", en: "Closing record" },
   "Revision de valores": { es: "Revision de valores", en: "Value review" },
-  "Asesores de baja": { es: "Asesores de baja", en: "Closing agents" },
+  "Agentes de baja": { es: "Agentes de baja", en: "Closing agents" },
   "Registro de cancelacion": { es: "Registro de cancelacion", en: "Cancellation record" },
-  "Asesores de cancelacion": { es: "Asesores de cancelacion", en: "Cancellation agents" },
+  "Agentes de cancelacion": { es: "Agentes de cancelacion", en: "Cancellation agents" },
   "Comunicado de baja": { es: "Comunicado de baja", en: "Offboarding communication" },
   "Comunicado de cancelacion": { es: "Comunicado de cancelacion", en: "Cancellation communication" },
   "Total pipeline": { es: "Pipeline total", en: "Total pipeline" },
@@ -735,7 +735,7 @@ Object.assign(copy, {
     es: "Motivo de cambio para senalar en Minuta",
     en: "Minute reason"
   },
-  "Nivel Asesor A/N": { es: "Nivel Asesor A/N", en: "Agent level A/M" },
+  "Nivel Agente A/M": { es: "Nivel Agente A/M", en: "Agent level A/M" },
   "Com por % / $": { es: "Com por % / $", en: "Commission by % / $" },
   "Participacion en ALTA %": { es: "Participacion en ALTA %", en: "Onboarding participation %" },
   Principal: { es: "Principal", en: "Primary" },
@@ -769,8 +769,8 @@ Object.assign(copy, {
   "Persona que registra": { es: "Persona que registra", en: "Recorded by" },
   "Revision de Valores de Propiedades": { es: "Revision de Valores de Propiedades", en: "Property value review" },
   "Clave Propiedad": { es: "Clave Propiedad", en: "Property key" },
-  "Asesores involucrados en baja / cierre": {
-    es: "Asesores involucrados en baja / cierre",
+  "Agentes involucrados en baja / cierre": {
+    es: "Agentes involucrados en baja / cierre",
     en: "Agents involved in closing / offboarding"
   },
   "Nivel A / M": { es: "Nivel A / M", en: "Level A / M" },
@@ -786,8 +786,8 @@ Object.assign(copy, {
   "Fecha Cancelación": { es: "Fecha Cancelación", en: "Cancellation date" },
   "Motivo Cancelacion": { es: "Motivo Cancelacion", en: "Cancellation reason" },
   "Motivo Cancelación": { es: "Motivo Cancelación", en: "Cancellation reason" },
-  "Asesor multirol sobre la misma propiedad": {
-    es: "Asesor multirol sobre la misma propiedad",
+  "Agente multirol sobre la misma propiedad": {
+    es: "Agente multirol sobre la misma propiedad",
     en: "Multi-role agent on the same property"
   },
   politica: { es: "politica", en: "policy" },
@@ -926,7 +926,7 @@ export function translateOperation(language: RemaxLanguage, operation: RemaxOper
 
 export function translateStaffType(language: RemaxLanguage, type: RemaxStaffType): string {
   const map = {
-    asesor: { es: "asesor", en: "agent" },
+    agente: { es: "agente", en: "agent" },
     direccion: { es: "direccion", en: "leadership" },
     administrativo: { es: "administrativo", en: "administrative" },
     recepcion: { es: "recepcion", en: "front desk" }
@@ -954,7 +954,7 @@ export function getRemaxDemoNavigation(language: RemaxLanguage, includeAdmin = f
       items: [
         { label: rt(language, "Propiedades"), href: "/remax-demo/propiedades" },
         { label: rt(language, "Valores"), href: "/remax-demo/valores" },
-        { label: rt(language, "Asesores"), href: "/remax-demo/asesores" },
+        { label: rt(language, "Agentes"), href: "/remax-demo/asesores" },
         { label: rt(language, "Propietarios"), href: "/remax-demo/propietarios" },
         { label: rt(language, "Comunicados"), href: "/remax-demo/comunicados" }
       ]

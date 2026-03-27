@@ -11,7 +11,7 @@ import "./remax-demo.css";
 
 export const metadata: Metadata = {
   title: "Zevi Capital Demo",
-  description: "Plataforma operativa inmobiliaria de Zevi Capital desarrollada en Astro"
+  description: "Plataforma de operacion comercial y seguimiento ejecutivo de Zevi Capital"
 };
 
 function formatToolbarDate(language: "es" | "en") {
@@ -33,7 +33,7 @@ export default async function RemaxDemoLayout({ children }: { children: ReactNod
       currentLanguage={language}
       currentSession={session}
       logoutAction={logoutAction}
-      shellTitle={rt(language, "Zevi Capital | Plataforma Operativa Inmobiliaria")}
+      shellTitle={rt(language, "Zevi Capital | Control Comercial y Seguimiento Ejecutivo")}
     >
       {children}
     </RemaxDemoShell>

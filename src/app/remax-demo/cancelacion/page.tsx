@@ -30,7 +30,7 @@ import {
 const cancelacionSteps = [
   { key: "busqueda", label: "Busqueda" },
   { key: "registro", label: "Registro de cancelacion" },
-  { key: "asesores", label: "Asesores de cancelacion" },
+  { key: "asesores", label: "Agentes de cancelacion" },
   { key: "comunicado", label: "Comunicado" }
 ] as const;
 
@@ -60,7 +60,7 @@ export default async function CancelacionPage({
         title={language === "en" ? "Property cancellation" : "Cancelacion de propiedad"}
         description={language === "en"
           ? "Cancellation workflow in the new platform: property selection, cancellation reason, commission yes/no, recording user, cancellation agents and communication."
-          : "Flujo de cancelacion de la nueva plataforma: seleccion de propiedad, motivo de cancelacion, comision si/no, persona que registra, asesores de cancelacion y comunicado."}
+          : "Flujo de cancelacion de la nueva plataforma: seleccion de propiedad, motivo de cancelacion, comision si/no, persona que registra, agentes de cancelacion y comunicado."}
         actions={
           <div className="remax-header-actions">
             <Link href="/remax-demo" className="button button-secondary">
@@ -93,7 +93,7 @@ export default async function CancelacionPage({
           }
         >
           <div className="remax-search-header">
-            <strong>{language === "en" ? "Search by key, neighborhood, street, gated area, subdivision or agent" : "Buscar por Clave, Colonia, Calle, Coto, Fraccionamiento o Asesor"}</strong>
+            <strong>{language === "en" ? "Search by key, neighborhood, street, gated area, subdivision or agent" : "Buscar por Clave, Colonia, Calle, Coto, Fraccionamiento o Agente"}</strong>
             <span>{language === "en" ? `Showing ${getPropertiesByStatus("Cancelada").length} cancelled records` : `Mostrando ${getPropertiesByStatus("Cancelada").length} registros cancelados`}</span>
           </div>
           <DataTable
@@ -111,7 +111,7 @@ export default async function CancelacionPage({
               },
               { key: "colonia", label: t("Colonia"), render: (row) => row.address.colonia },
               { key: "domicilio", label: t("Domicilio"), render: (row) => `${row.address.calle} ${row.address.noExt}` },
-              { key: "asesor", label: language === "en" ? "Agent" : "Asesor", render: (row) => getAdvisorById(row.asesoresAlta[0]?.advisorId ?? "")?.nombre ?? "" },
+              { key: "asesor", label: language === "en" ? "Agent" : "Agente", render: (row) => getAdvisorById(row.asesoresAlta[0]?.advisorId ?? "")?.nombre ?? "" },
               { key: "precio", label: language === "en" ? "Price" : "Precio", align: "right", render: (row) => formatCurrencyMXN(getCurrentValue(row), language) },
               { key: "status", label: language === "en" ? "Property status" : "Status Propiedad", render: () => translatePropertyStatus(language, "Cancelada") }
             ]}
@@ -124,7 +124,7 @@ export default async function CancelacionPage({
           title={language === "en" ? "Property cancellation details" : "Registro de Cancelacion de Propiedades"}
           action={
             <Link href={`/remax-demo/cancelacion?step=asesores&propiedad=${property.clave}`} className="button">
-              {language === "en" ? "Register cancellation agents" : "Registrar Asesores de Cancelacion"}
+              {language === "en" ? "Register cancellation agents" : "Registrar Agentes de Cancelacion"}
             </Link>
           }
         >
@@ -148,7 +148,7 @@ export default async function CancelacionPage({
 
       {step === "asesores" ? (
         <AccessSection
-          title={language === "en" ? "Cancellation agents" : "Asesores de cancelacion"}
+          title={language === "en" ? "Cancellation agents" : "Agentes de cancelacion"}
           action={
             <Link href={`/remax-demo/cancelacion?step=comunicado&propiedad=${property.clave}`} className="button">
               {language === "en" ? "View communication" : "Ver comunicado"}
@@ -161,7 +161,7 @@ export default async function CancelacionPage({
             columns={[
               {
                 key: "asesor",
-                label: language === "en" ? "Agent" : "Asesor",
+                label: language === "en" ? "Agent" : "Agente",
                 render: (row) => getAdvisorById(row.advisorId)?.nombre ?? row.advisorId
               },
               { key: "nivel", label: t("Nivel"), render: (row) => row.nivel },
@@ -176,7 +176,7 @@ export default async function CancelacionPage({
           />
 
           <div className="remax-role-callout">
-            <strong>{t("Asesor multirol sobre la misma propiedad")}</strong>
+            <strong>{t("Agente multirol sobre la misma propiedad")}</strong>
             <p>
               {roleMatrix.length > 0
                 ? roleMatrix
@@ -184,7 +184,7 @@ export default async function CancelacionPage({
                     .join(" · ")
                 : language === "en"
                   ? "The model allows the same agent to be registered in onboarding and cancellation without duplicating records."
-                  : "El modelo permite registrar el mismo asesor en alta y cancelacion sin duplicar expedientes."}
+                  : "El modelo permite registrar el mismo agente en alta y cancelacion sin duplicar expedientes."}
             </p>
           </div>
         </AccessSection>

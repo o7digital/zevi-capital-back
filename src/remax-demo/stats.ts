@@ -156,7 +156,7 @@ export function getAdviserSummaryRows() {
         total: new Set([...alta, ...baja, ...cancelacion].map((property) => property.clave)).size
       };
     })
-    .filter((row) => row.total > 0 || row.advisor.tipoPersonal !== "asesor");
+    .filter((row) => row.total > 0 || row.advisor.tipoPersonal !== "agente");
 }
 
 export function getOwnerRows() {

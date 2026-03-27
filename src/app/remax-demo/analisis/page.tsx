@@ -34,7 +34,7 @@ export default async function AnalisisInteligentePage() {
         description={
           language === "en"
             ? "Assisted classification with Hugging Face models to prioritize leads, detect commercial risk and improve follow-up across agent notes, client comments and operational interactions."
-            : "Clasificacion asistida con modelos de Hugging Face para priorizar leads, detectar riesgo comercial y mejorar el seguimiento sobre notas de asesores, comentarios de clientes e interacciones operativas."
+            : "Clasificacion asistida con modelos de Hugging Face para priorizar leads, detectar riesgo comercial y mejorar el seguimiento sobre notas de agentes, comentarios de clientes e interacciones operativas."
         }
         actions={
           <>

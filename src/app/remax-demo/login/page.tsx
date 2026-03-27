@@ -80,7 +80,7 @@ export default async function RemaxDemoLoginPage({
           <input
             type="email"
             name="email"
-            placeholder={language === "en" ? "demo@remax-capital-demo.test" : "usuario@remax-capital-demo.test"}
+            placeholder={language === "en" ? "demo@zevi-capital-demo.test" : "usuario@zevi-capital-demo.test"}
             autoComplete="off"
             autoCapitalize="none"
             autoCorrect="off"

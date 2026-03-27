@@ -63,7 +63,7 @@ export default async function BajaPage({
         title={language === "en" ? "Property closing / offboarding" : "Baja / cierre de propiedad"}
         description={language === "en"
           ? "Offboarding workflow in the new platform: property search, status change, value review, involved agents and generated communication."
-          : "Flujo de baja de la nueva plataforma: busqueda de propiedad, cambio de estatus, revision de valores, asesores involucrados y comunicado generado."}
+          : "Flujo de baja de la nueva plataforma: busqueda de propiedad, cambio de estatus, revision de valores, agentes involucrados y comunicado generado."}
         actions={
           <div className="remax-header-actions">
             <Link href="/remax-demo" className="button button-secondary">
@@ -96,7 +96,7 @@ export default async function BajaPage({
           }
         >
           <div className="remax-search-header">
-            <strong>{language === "en" ? "Search by key, neighborhood, street, gated area, subdivision or agent" : "Buscar por Clave, Colonia, Calle, Coto, Fraccionamiento o Asesor"}</strong>
+            <strong>{language === "en" ? "Search by key, neighborhood, street, gated area, subdivision or agent" : "Buscar por Clave, Colonia, Calle, Coto, Fraccionamiento o Agente"}</strong>
             <span>{language === "en" ? `Showing ${getSearchableProperties().length} demo records` : `Mostrando ${getSearchableProperties().length} registros demo`}</span>
           </div>
           <DataTable
@@ -116,7 +116,7 @@ export default async function BajaPage({
               { key: "domicilio", label: t("Domicilio"), render: (row) => row.domicilio },
               { key: "coto", label: t("Coto"), render: (row) => row.coto },
               { key: "fracc", label: t("Fraccionamiento"), render: (row) => row.fraccionamiento },
-              { key: "asesor", label: language === "en" ? "Agent" : "Asesor", render: (row) => row.asesor },
+              { key: "asesor", label: language === "en" ? "Agent" : "Agente", render: (row) => row.asesor },
               { key: "precio", label: language === "en" ? "Price" : "Precio", align: "right", render: (row) => formatCurrencyMXN(row.precio, language) },
               {
                 key: "estatus",
@@ -176,7 +176,7 @@ export default async function BajaPage({
           title={language === "en" ? "Property value review" : "Revision de Valores de Propiedades"}
           action={
             <Link href={`/remax-demo/baja?step=asesores&propiedad=${property.clave}`} className="button">
-              {language === "en" ? "Go to closing agents" : "Ir a Asesores Baja"}
+              {language === "en" ? "Go to closing agents" : "Ir a Agentes Baja"}
             </Link>
           }
         >
@@ -208,7 +208,7 @@ export default async function BajaPage({
 
       {step === "asesores" ? (
         <AccessSection
-          title={language === "en" ? "Agents involved in closing / offboarding" : "Asesores involucrados en baja / cierre"}
+          title={language === "en" ? "Agents involved in closing / offboarding" : "Agentes involucrados en baja / cierre"}
           action={
             <Link href={`/remax-demo/baja?step=comunicado&propiedad=${property.clave}`} className="button">
               {language === "en" ? "View communication" : "Ver comunicado"}
@@ -221,7 +221,7 @@ export default async function BajaPage({
             columns={[
               {
                 key: "asesor",
-                label: language === "en" ? "Agent" : "Asesor",
+                label: language === "en" ? "Agent" : "Agente",
                 render: (row) => getAdvisorById(row.advisorId)?.nombre ?? row.advisorId
               },
               { key: "nivel", label: t("Nivel A / M"), render: (row) => row.nivel },
@@ -244,7 +244,7 @@ export default async function BajaPage({
                     .join(" · ")
                 : language === "en"
                   ? "This closing does not repeat agents between onboarding and offboarding, but the model already supports it."
-                  : "Este cierre no repite asesores entre alta y baja, pero el modelo ya lo soporta."}
+                  : "Este cierre no repite agentes entre alta y baja, pero el modelo ya lo soporta."}
             </p>
           </div>
         </AccessSection>

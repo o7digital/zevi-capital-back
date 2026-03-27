@@ -36,7 +36,7 @@ export default async function AsesoresPage({
   return (
     <div className="remax-page-stack">
       <RemaxPageHeader
-        title={language === "en" ? "Agents" : "Asesores"}
+        title={language === "en" ? "Agents" : "Agentes"}
         description={language === "en" ? "Agent view for the new platform: main table by context, A/M level, participation and linked properties. Mariana Fuentes is shown as General Manager and also Class A Agent." : "Vista de asesores de la nueva plataforma: tabla principal por contexto, nivel A/M, participacion y propiedades vinculadas. Mariana Fuentes se muestra como Directora General y ademas Asesora A."}
         actions={
           <div className="remax-header-actions">
@@ -57,7 +57,7 @@ export default async function AsesoresPage({
           columns={[
             {
               key: "asesor",
-              label: language === "en" ? "Agent" : "Asesor",
+              label: language === "en" ? "Agent" : "Agente",
               render: (row) => (
                 <Link href={`/remax-demo/asesores?asesor=${row.advisor.id}`}>
                   <strong>{row.advisor.nombre}</strong>

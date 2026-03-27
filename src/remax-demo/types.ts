@@ -1,5 +1,5 @@
 export type RemaxAdvisorClass = "A" | "M" | null;
-export type RemaxStaffType = "asesor" | "direccion" | "administrativo" | "recepcion";
+export type RemaxStaffType = "agente" | "direccion" | "administrativo" | "recepcion";
 export type RemaxPropertyStatus = "Activa" | "Cerrada" | "Cancelada";
 export type RemaxOperation = "Venta" | "Renta";
 export type RemaxCommunicationType = "ALTA" | "BAJA" | "CANCELACION";

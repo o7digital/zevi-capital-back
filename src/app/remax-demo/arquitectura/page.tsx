@@ -32,7 +32,7 @@ export default async function ArquitecturaPage() {
           <ul className="remax-feature-list">
             <li>{language === "en" ? "Modern front end focused on operational flow, following Zevi Capital's real structure." : "Frontend moderno orientado a flujo operativo, siguiendo la estructura real de Zevi Capital."}</li>
             <li>{language === "en" ? "Astro as the interface layer for performance and clear composition." : "Astro como capa de interfaz para rendimiento y composicion clara."}</li>
-            <li>{language === "en" ? "Supabase for auth, database and relational model by property, agent and communication." : "Supabase para auth, base de datos y modelo relacional por propiedad, asesor y comunicado."}</li>
+            <li>{language === "en" ? "Supabase for auth, database and relational model by property, agent and communication." : "Supabase para auth, base de datos y modelo relacional por propiedad, agente y comunicado."}</li>
             <li>{language === "en" ? "Railway for jobs, internal services and backend deployment." : "Railway para jobs, servicios internos y despliegue backend."}</li>
             <li>{language === "en" ? "Real history, multi-user traceability and stronger role control for a scalable operation." : "Historico real, trazabilidad multiusuario y mejor control de roles para una operacion escalable."}</li>
           </ul>
@@ -40,7 +40,7 @@ export default async function ArquitecturaPage() {
 
         <AccessSection title={language === "en" ? "Phase B - iOS / Android wrapper" : "Fase B - Wrapper iOS / Android"} accent="red">
           <ul className="remax-feature-list">
-            <li>{language === "en" ? "Mobile wrapper on top of the same web app for field agents." : "Wrapper movil sobre la misma webapp para asesores en campo."}</li>
+            <li>{language === "en" ? "Mobile wrapper on top of the same web app for field agents." : "Wrapper movil sobre la misma webapp para agentes en campo."}</li>
             <li>{language === "en" ? "Property, status, communications and follow-up access from the phone." : "Consulta de propiedades, status, comunicados y seguimiento desde telefono."}</li>
             <li>{language === "en" ? "Foundation ready to evolve into notifications and more automation." : "Base lista para evolucionar a notificaciones y mas automatizaciones."}</li>
             <li>{language === "en" ? "Lower risk and cost than rewriting the entire operation natively from scratch." : "Menor riesgo y menor costo que reescribir toda la operacion en nativo desde cero."}</li>
@@ -56,7 +56,7 @@ export default async function ArquitecturaPage() {
             <p>
               {language === "en"
                 ? "Designed for leadership, administration, commercial coordination and internal operations. This stage centralizes property, owner, agent, visit, closing, cancellation, commission and operational control management in a modern, clear and scalable web interface."
-                : "Pensada para direccion, administracion, coordinacion comercial y operacion interna. Esta etapa centraliza la gestion de propiedades, propietarios, asesores, visitas, cierres, cancelaciones, comisiones y control operativo en una interfaz web moderna, clara y escalable."}
+                : "Pensada para direccion, administracion, coordinacion comercial y operacion interna. Esta etapa centraliza la gestion de propiedades, propietarios, agentes, visitas, cierres, cancelaciones, comisiones y control operativo en una interfaz web moderna, clara y escalable."}
             </p>
             <ul className="remax-feature-list">
               <li>{language === "en" ? "Centralized management" : "Gestion centralizada"}</li>
@@ -68,14 +68,14 @@ export default async function ArquitecturaPage() {
 
           <article className="remax-context-card remax-roadmap-card">
             <span>{language === "en" ? "Stage 2" : "Etapa 2"}</span>
-            <strong>{language === "en" ? "Mobile App for Field Agents" : "App movil para asesores en campo"}</strong>
+            <strong>{language === "en" ? "Mobile App for Field Agents" : "App movil para agentes en campo"}</strong>
             <p>
               {language === "en"
                 ? "A natural evolution of the platform into a mobile experience for iPhone and Android, focused on agents outside the office. The goal is to enable faster commercial follow-up, visit logging, fast client contact and real-time operation updates through a wrapper connected to the same system base."
-                : "Evolucion natural de la plataforma hacia una experiencia movil para iPhone y Android, enfocada en asesores fuera de oficina. El objetivo es permitir seguimiento comercial mas agil, registro de visitas, contacto rapido con clientes y actualizacion de operaciones en tiempo real mediante un wrapper conectado a la misma base del sistema."}
+                : "Evolucion natural de la plataforma hacia una experiencia movil para iPhone y Android, enfocada en agentes fuera de oficina. El objetivo es permitir seguimiento comercial mas agil, registro de visitas, contacto rapido con clientes y actualizacion de operaciones en tiempo real mediante un wrapper conectado a la misma base del sistema."}
             </p>
             <ul className="remax-feature-list">
-              <li>{language === "en" ? "Agent dashboard" : "Dashboard del asesor"}</li>
+              <li>{language === "en" ? "Agent dashboard" : "Dashboard del agente"}</li>
               <li>{language === "en" ? "Visit schedule" : "Agenda de visitas"}</li>
               <li>{language === "en" ? "Property profile" : "Ficha de propiedad"}</li>
               <li>{language === "en" ? "Prospect follow-up" : "Seguimiento de prospectos"}</li>

@@ -1,4 +1,4 @@
-export type RemaxDemoRole = "direccion" | "asesor";
+export type RemaxDemoRole = "direccion" | "agente";
 
 interface RemaxDemoAccount {
   id: string;
@@ -30,20 +30,20 @@ const demoAccounts: RemaxDemoAccount[] = [
   {
     id: "demo-direccion",
     name: "Claire Dubois",
-    email: "direccion.demo@remax-capital-demo.test",
+    email: "direccion.demo@zevi-capital-demo.test",
     password: "DemoDireccion26!",
     role: "direccion",
     roleLabel: "Direccion demo",
     sessionToken: "remax-demo-session-mariana-4f7c91"
   },
   {
-    id: "demo-asesor",
+    id: "demo-agente",
     name: "Julien Moreau",
-    email: "asesor.demo@remax-capital-demo.test",
-    password: "DemoAsesor26!",
-    role: "asesor",
-    roleLabel: "Asesor demo",
-    sessionToken: "remax-demo-session-luis-92ab44"
+    email: "agente.demo@zevi-capital-demo.test",
+    password: "DemoAgente26!",
+    role: "agente",
+    roleLabel: "Agente demo",
+    sessionToken: "zevi-demo-session-agente-92ab44"
   }
 ];
 

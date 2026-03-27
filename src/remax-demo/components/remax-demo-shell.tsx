@@ -36,7 +36,7 @@ function getFormTabs(pathname: string, step: string | null, language: RemaxLangu
       expediente: rt(language, "Expediente"),
       condiciones: rt(language, "Condiciones"),
       valores: rt(language, "Valores"),
-      asesores: rt(language, "Asesores"),
+      asesores: rt(language, "Agentes"),
       propietarios: rt(language, "Propietarios"),
       ficha: language === "en" ? "Technical Sheet" : "Ficha tecnica"
     } as const;
@@ -53,7 +53,7 @@ function getFormTabs(pathname: string, step: string | null, language: RemaxLangu
       busqueda: rt(language, "Busqueda"),
       registro: rt(language, "Registro"),
       valores: rt(language, "Valores"),
-      asesores: rt(language, "Asesores"),
+      asesores: rt(language, "Agentes"),
       comunicado: rt(language, "Comunicado")
     } as const;
 
@@ -68,7 +68,7 @@ function getFormTabs(pathname: string, step: string | null, language: RemaxLangu
     const labelByStep = {
       busqueda: rt(language, "Busqueda"),
       registro: rt(language, "Registro"),
-      asesores: rt(language, "Asesores"),
+      asesores: rt(language, "Agentes"),
       comunicado: rt(language, "Comunicado")
     } as const;
 
@@ -88,7 +88,7 @@ function getFormTabs(pathname: string, step: string | null, language: RemaxLangu
   }
 
   if (pathname === "/remax-demo/asesores") {
-    return [rt(language, "Plataforma Zevi Capital"), rt(language, "Equipo"), rt(language, "Asesores")];
+    return [rt(language, "Plataforma Zevi Capital"), rt(language, "Equipo"), rt(language, "Agentes")];
   }
 
   if (pathname === "/remax-demo/comunicados") {
@@ -244,7 +244,7 @@ export function RemaxDemoShell({
 
         <div className="remax-side-note">
           <span>{rt(currentLanguage, "Gestion centralizada")}</span>
-          <strong>{rt(currentLanguage, "Propiedades, asesores y cierres")}</strong>
+          <strong>{rt(currentLanguage, "Propiedades, agentes y cierres")}</strong>
           <p>{rt(currentLanguage, "Operacion comercial, cartera, propietarios, visitas y comunicados en una sola plataforma.")}</p>
         </div>
 
@@ -282,7 +282,7 @@ export function RemaxDemoShell({
           </div>
           <div className="remax-toolbar-meta">
             <strong>{currentDateLabel}</strong>
-            <p>{rt(currentLanguage, "Gestion centralizada de propiedades, asesores, propietarios, visitas y cierres")}</p>
+            <p>{rt(currentLanguage, "Gestion centralizada de propiedades, agentes, propietarios, visitas y cierres")}</p>
           </div>
         </header>
         <main className="remax-content">{children}</main>

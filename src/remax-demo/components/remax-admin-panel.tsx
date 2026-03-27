@@ -57,11 +57,11 @@ interface CommissionFormState {
 const defaultAdvisorForm: AdvisorFormState = {
   nombre: "Camille Laurent",
   clase: "A",
-  tipoPersonal: "asesor",
+  tipoPersonal: "agente",
   rol: "Captacion residencial CDMX",
   comisionRate: "7",
   ciudadBase: "Polanco, Miguel Hidalgo, CDMX",
-  correo: "camille.laurent@remax-capital-demo.test",
+  correo: "camille.laurent@zevi-capital-demo.test",
   telefono: "55 1000 2040"
 };
 
@@ -144,7 +144,7 @@ export function RemaxAdminPanel({
   );
 
   const activeCommercialUsers = advisors.filter(
-    (advisor) => advisor.activo && (advisor.tipoPersonal === "asesor" || advisor.tipoPersonal === "direccion")
+    (advisor) => advisor.activo && (advisor.tipoPersonal === "agente" || advisor.tipoPersonal === "direccion")
   ).length;
   const activeOperationsUsers = advisors.filter(
     (advisor) => advisor.activo && (advisor.tipoPersonal === "administrativo" || advisor.tipoPersonal === "recepcion")
@@ -207,7 +207,7 @@ export function RemaxAdminPanel({
     }
 
     const commissionRate =
-      advisorForm.tipoPersonal === "asesor" || advisorForm.tipoPersonal === "direccion"
+      advisorForm.tipoPersonal === "agente" || advisorForm.tipoPersonal === "direccion"
         ? parsePositiveNumber(advisorForm.comisionRate) / 100
         : null;
 
@@ -215,7 +215,7 @@ export function RemaxAdminPanel({
       id: `sandbox-${slugify(nombre)}-${Date.now()}`,
       nombre,
       clase:
-        advisorForm.tipoPersonal === "asesor" || advisorForm.tipoPersonal === "direccion"
+        advisorForm.tipoPersonal === "agente" || advisorForm.tipoPersonal === "direccion"
           ? advisorForm.clase
           : null,
       tipoPersonal: advisorForm.tipoPersonal,
@@ -223,7 +223,7 @@ export function RemaxAdminPanel({
       comisionRate: commissionRate,
       activo: true,
       ciudadBase,
-      correo: advisorForm.correo.trim() || `${slugify(nombre)}@remax-capital-demo.test`,
+      correo: advisorForm.correo.trim() || `${slugify(nombre)}@zevi-capital-demo.test`,
       telefono: advisorForm.telefono.trim() || "55 0000 0000",
       scope: "sandbox"
     };
@@ -232,7 +232,7 @@ export function RemaxAdminPanel({
     setAdvisorForm({
       ...defaultAdvisorForm,
       nombre: "Sophie Bernard",
-      correo: "sophie.bernard@remax-capital-demo.test",
+      correo: "sophie.bernard@zevi-capital-demo.test",
       ciudadBase: "Roma Norte, Cuauhtemoc, CDMX",
       telefono: "55 1000 3050"
     });
@@ -262,7 +262,7 @@ export function RemaxAdminPanel({
         <article className="remax-admin-kpi-card">
           <span>{isEnglish ? "Commercial users" : "Usuarios comerciales"}</span>
           <strong>{activeCommercialUsers}</strong>
-          <p>{isEnglish ? "Direction and active agents in the demo roster." : "Direccion y asesores activos en el roster demo."}</p>
+          <p>{isEnglish ? "Direction and active agents in the demo roster." : "Direccion y agentes activos en el roster demo."}</p>
         </article>
         <article className="remax-admin-kpi-card">
           <span>{isEnglish ? "Operations users" : "Usuarios operativos"}</span>
@@ -283,7 +283,7 @@ export function RemaxAdminPanel({
 
       <div className="remax-two-columns">
         <AccessSection
-          title={isEnglish ? "Demo advisor onboarding" : "Alta demo de asesores"}
+          title={isEnglish ? "Demo agent onboarding" : "Alta demo de agentes"}
           accent="blue"
           action={
             sandboxAdvisors.length > 0 ? (
@@ -296,8 +296,8 @@ export function RemaxAdminPanel({
           <form className="remax-admin-stack" onSubmit={handleAddAdvisor}>
             <p className="remax-admin-helper">
               {isEnglish
-                ? "This creates test-only advisor profiles with French names and CDMX bases. The records stay local to the browser."
-                : "Esto crea perfiles de prueba con nombres franceses y bases CDMX. Los registros se quedan solo en el navegador."}
+                ? "This creates test-only agent profiles with French names and CDMX bases. The records stay local to the browser."
+                : "Esto crea perfiles de agente de prueba con nombres franceses y bases CDMX. Los registros se quedan solo en el navegador."}
             </p>
 
             <div className="remax-form-grid remax-form-grid-4">
@@ -326,7 +326,7 @@ export function RemaxAdminPanel({
                     updateAdvisorForm("tipoPersonal", event.target.value as RemaxStaffType)
                   }
                 >
-                  <option value="asesor">{isEnglish ? "Agent" : "Asesor"}</option>
+                  <option value="agente">{isEnglish ? "Agent" : "Agente"}</option>
                   <option value="direccion">{isEnglish ? "Leadership" : "Direccion"}</option>
                   <option value="administrativo">{isEnglish ? "Administrative" : "Administrativo"}</option>
                   <option value="recepcion">{isEnglish ? "Front desk" : "Recepcion"}</option>
@@ -374,7 +374,7 @@ export function RemaxAdminPanel({
 
             <div className="remax-admin-form-actions">
               <button type="submit" className="button">
-                {isEnglish ? "Save demo advisor" : "Guardar asesor demo"}
+                {isEnglish ? "Save demo agent" : "Guardar agente demo"}
               </button>
               <button
                 type="button"
@@ -383,11 +383,11 @@ export function RemaxAdminPanel({
                   setAdvisorForm({
                     nombre: "Juliette Morel",
                     clase: "M",
-                    tipoPersonal: "asesor",
+                    tipoPersonal: "agente",
                     rol: "Rentas ejecutivas CDMX",
                     comisionRate: "4.5",
                     ciudadBase: "Del Valle, Benito Juarez, CDMX",
-                    correo: "juliette.morel@remax-capital-demo.test",
+                    correo: "juliette.morel@zevi-capital-demo.test",
                     telefono: "55 1000 1180"
                   })
                 }
@@ -540,13 +540,13 @@ export function RemaxAdminPanel({
             <p className="remax-admin-helper">
               {isEnglish
                 ? "Yes, it is possible, but today only the advisor admin sandbox writes local test records. The existing property onboarding flow is still presentational."
-                : "Si es posible, pero hoy solo el sandbox admin de asesores escribe registros locales de prueba. El flujo de alta de propiedad sigue siendo presentacional."}
+                : "Si es posible, pero hoy solo el sandbox admin de agentes escribe registros locales de prueba. El flujo de alta de propiedad sigue siendo presentacional."}
             </p>
 
             <div className="remax-admin-status-grid">
               <article className="remax-admin-status-card">
                 <span>{isEnglish ? "Available now" : "Disponible ahora"}</span>
-                <strong>{isEnglish ? "Sandbox advisor creation" : "Alta sandbox de asesores"}</strong>
+                <strong>{isEnglish ? "Sandbox agent creation" : "Alta sandbox de agentes"}</strong>
                 <p>
                   {isEnglish
                     ? "Useful for the client to test creation, validation and admin review without touching real data."
@@ -569,7 +569,7 @@ export function RemaxAdminPanel({
                 {isEnglish ? "Open property onboarding flow" : "Abrir flujo de alta de propiedad"}
               </Link>
               <Link href="/remax-demo/asesores" className="button button-secondary">
-                {isEnglish ? "Review team view" : "Revisar vista de asesores"}
+                {isEnglish ? "Review agent view" : "Revisar vista de agentes"}
               </Link>
             </div>
           </div>
@@ -597,7 +597,7 @@ export function RemaxAdminPanel({
           columns={[
             {
               key: "nombre",
-              label: isEnglish ? "Advisor" : "Asesor",
+              label: isEnglish ? "Agent" : "Agente",
               render: (advisor) => (
                 <div>
                   <strong>{advisor.nombre}</strong>
